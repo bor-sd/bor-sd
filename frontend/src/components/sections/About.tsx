@@ -34,7 +34,7 @@ export function About() {
 
           <div className="mt-12 rounded-lg border border-line bg-surface p-6 md:p-8">
             <p className="font-mono text-xs uppercase tracking-[0.18em] text-faint">
-              Now <span className="text-accent">·</span> updated {now.updatedAt}
+              Now
             </p>
             <div className="mt-5 grid gap-6 md:grid-cols-3">
               {now.items.map((item) => (

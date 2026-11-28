@@ -34,6 +34,22 @@ function ProjectCard({ project }: { project: Project }) {
       <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">
         {project.description}
       </p>
+      {project.role || project.result ? (
+        <dl className="mt-4 space-y-1 text-sm">
+          {project.role ? (
+            <div className="flex gap-2">
+              <dt className="text-faint">Role</dt>
+              <dd className="font-medium text-ink">{project.role}</dd>
+            </div>
+          ) : null}
+          {project.result ? (
+            <div className="flex gap-2">
+              <dt className="text-faint">Result</dt>
+              <dd className="font-medium text-accent-strong">{project.result}</dd>
+            </div>
+          ) : null}
+        </dl>
+      ) : null}
       <div className="mt-5 flex flex-wrap gap-2">
         {project.tags.map((tag) => (
           <Tag key={tag}>{tag}</Tag>
@@ -49,7 +65,7 @@ function ProjectCard({ project }: { project: Project }) {
               className={linkClass}
             >
               <ExternalLink className="h-4 w-4" aria-hidden />
-              Live
+              {project.liveLabel ?? "Live"}
             </a>
           ) : null}
           {project.repoUrl ? (

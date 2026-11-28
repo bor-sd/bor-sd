@@ -20,7 +20,7 @@ export const site = {
   tagline:
     "Software engineer and student from Ljubljana, building full-stack and AI apps.",
   description:
-    "I'm Bor, a software engineer at Neoproject in Ljubljana. I build full-stack and AI apps with Python, FastAPI, Next.js and PostgreSQL. I've just started computer science at FRI (University of Ljubljana) after finishing Gimnazija Šentvid.",
+    "I'm Bor, a software engineer at Neoproject in Ljubljana. I build full-stack and AI apps with Python, FastAPI, Next.js and PostgreSQL. I study computer science at FRI (University of Ljubljana).",
   // Canonical URL — the repo's live Vercel deployment. Swap to a custom domain later.
   url: "https://borskaledemsar.vercel.app",
   keywords: [
@@ -44,7 +44,7 @@ export const hero = {
   greeting: "Hi, I'm Bor.",
   headline: "I build full-stack and AI apps.",
   subhead:
-    "I'm a software engineer at Neoproject here in Ljubljana, and I've just started computer science at FRI after finishing Gimnazija Šentvid. I've been building real software for about two years now, mostly AI things with Python on the back end and Next.js on the front. When I'm not at my laptop, you'll usually find me on a basketball court or somewhere outdoors.",
+    "I'm a software engineer at Neoproject here in Ljubljana, and I study computer science at FRI. I've been building real software since 2024, mostly AI things with Python on the back end and Next.js on the front. When I'm not at my laptop, you'll usually find me on a basketball court or somewhere outdoors.",
   photo: "/me.jpg" as string | null,
   ctas: [
     { label: "See my work", href: "#projects", primary: true },
@@ -58,7 +58,7 @@ export const about = {
   paragraphs: [
     "I've been getting paid to build software since 2024. I started out freelancing, then did about ten months at HolyShift, and now I'm at Neoproject working on AI platforms and internal tools. That's where most of my time goes. I also give Hermes a hand with some Odoo work whenever they need it.",
     "Most of what I do sits somewhere between full-stack and AI. On a normal day that means Python and FastAPI on the back end, Next.js and TypeScript on the front, a Postgres database underneath, and usually some kind of AI agent in the middle. I care a lot more about software that actually works and gets used than about something that just looks good in a demo.",
-    "I grew up in Medvode, a small town just outside Ljubljana. I finished Gimnazija Šentvid this summer and I'm now starting at FRI, the computer science faculty at the University of Ljubljana.",
+    "I grew up in Medvode, a small town just outside Ljubljana. I finished Gimnazija Šentvid in 2026 and now study at FRI, the computer science faculty at the University of Ljubljana.",
     "Away from the screen I play a lot of basketball, run, lift, ski and take photos. There's more on all of that further down if you're curious.",
   ],
   facts: [
@@ -75,9 +75,8 @@ export const about = {
 /* ----------------------------------- Now ------------------------------------ */
 
 // Your low-effort heartbeat: update these three lines now and then, push,
-// and the site feels alive. The date shows on the page.
+// and the site feels alive. No date on purpose, so it never looks stale.
 export const now = {
-  updatedAt: "September 2026",
   items: [
     {
       label: "Working on",
@@ -145,7 +144,7 @@ export const journey: JourneyItem[] = [
     text: "Joined Neoproject in Ljubljana to work on full-stack and AI projects, all while finishing school and my last season at ZRI.",
   },
   {
-    year: "Sep 2026",
+    year: "Oct 2026",
     title: "FRI · University of Ljubljana",
     text: "Started computer science at FRI, the CS faculty at the University of Ljubljana, to get the theory side down after a couple of years of mostly just building things.",
   },
@@ -161,7 +160,12 @@ export type Project = {
   description: string;
   tags: string[];
   kind: "solo" | "team";
+  role?: string;
+  // One hard number: users, tenants, workflows, build time.
+  result?: string;
   liveUrl?: string;
+  // Link text for liveUrl. Defaults to "Live".
+  liveLabel?: string;
   repoUrl?: string;
   featured?: boolean;
   wip?: boolean;
@@ -186,6 +190,7 @@ export const projects: Project[] = [
       "I spent about ten months on the team that built HolyShift, an AI platform that tests product ideas against what real buyers are actually saying. I worked all over the stack: the agent pipelines, the Python services and the Next.js frontend.",
     tags: ["Agentic AI", "Python", "FastAPI", "Next.js"],
     kind: "team",
+    role: "Full-stack engineer",
     liveUrl: "https://www.holyshift.ai",
     featured: true,
   },
@@ -195,6 +200,8 @@ export const projects: Project[] = [
       "My family has made violins in Ljubljana for three generations. I took their site off an old Joomla install and rebuilt it as a Next.js app in three languages, with a CMS behind it, a gallery and contact forms. Live since summer 2026.",
     tags: ["Next.js", "TypeScript", "Sanity", "Supabase"],
     kind: "solo",
+    role: "Sole developer",
+    result: "Built and launched in 4 months",
     liveUrl: "https://demsarvioline.si",
   },
   {
@@ -203,7 +210,9 @@ export const projects: Project[] = [
       "I help out at Hermes (hbs.si), the biggest Odoo partner in Slovenia, whenever they need an extra pair of hands. I build custom Odoo modules and features for their clients.",
     tags: ["Odoo", "Python", "ERP"],
     kind: "team",
+    role: "Odoo developer, part-time",
     liveUrl: "https://www.hbs.si/en_US",
+    liveLabel: "Company",
   },
   {
     title: "BizMatch AI - procurement automation",
@@ -220,6 +229,7 @@ export const projects: Project[] = [
       "A little side project. You hook up your Strava and it renames your activities for you, with an AI pipeline writing the names from your route, where you went and how the run actually went.",
     tags: ["Next.js", "FastAPI", "LangGraph", "PostgreSQL"],
     kind: "solo",
+    role: "Sole developer",
     maintenance: true,
   },
 ];
@@ -233,11 +243,11 @@ export const skillGroups: { title: string; items: string[] }[] = [
   },
   {
     title: "AI & agents",
-    items: ["Automatization", "AI Agents", "LangGraph", "LLM integrations", "AI-driven products"],
+    items: ["Automation", "AI Agents", "LangGraph", "LLM integrations", "AI-driven products"],
   },
   {
     title: "Frameworks",
-    items: ["Odoo","FastAPI", "Next.js", "React", "Django", "Flask"],
+    items: ["Odoo", "FastAPI", "Next.js", "React"],
   },
   {
     title: "Data, infra & tooling",
@@ -331,8 +341,9 @@ export const basketball = {
     { label: "School team", value: "Gimnazija Šentvid" },
   ],
   highlights: [
-    "Got to quarterfinals a few times over the last few years, but never managed to snag a medal. The competition is tough.",
-    "National champ with the school team in 2025 and 3x3 national champ in 2026."
+    "Club: reached the quarterfinals a few times, but no medal yet. The competition is tough.",
+    "School team (Gimnazija Šentvid): national champions in 2025.",
+    "3x3: national champions in 2026.",
   ],
 };
 
@@ -388,8 +399,7 @@ export const navLinks = [
   { label: "Projects", href: "#projects" },
   { label: "Journey", href: "#journey" },
   { label: "Skills", href: "#skills" },
-  { label: "Profile", href: "#profile" },
-  { label: "Court", href: "#court" },
-  { label: "Gallery", href: "#gallery" },
+  // Profile, Court and Gallery sit one after another, so one link covers all three.
+  { label: "Life", href: "#profile" },
   { label: "Contact", href: "#contact" },
 ];
