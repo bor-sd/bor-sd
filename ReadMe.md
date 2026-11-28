@@ -2,7 +2,7 @@
 
 # 💫 About Me:
 High school student combining competitive sports experience and school work with a passion for software engineering and AI development.
-On the court, I compete in structured youth basketball leagues with Košarkarski klub Ljubljana and represent my school Gimnazija Šentvid in national tournaments. Off the court, I build full-stack and AI-driven systems using Python, FastAPI, Next.js, and PostgreSQL. 
+On the court, I compete in structured youth basketball leagues with Košarkarski klub Ljubljana, and while at Gimnazija Šentvid I played for the school team in national tournaments. Off the court, I build full-stack and AI-driven systems using Python, FastAPI, Next.js, and PostgreSQL. 
 I value disciplined execution, data-verified insights, and practical engineering solutions in both sports and work.
 
 

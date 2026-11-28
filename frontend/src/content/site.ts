@@ -160,9 +160,6 @@ export type Project = {
   description: string;
   tags: string[];
   kind: "solo" | "team";
-  role?: string;
-  // One hard number: users, tenants, workflows, build time.
-  result?: string;
   liveUrl?: string;
   // Link text for liveUrl. Defaults to "Live".
   liveLabel?: string;
@@ -185,23 +182,11 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    title: "HolyShift - AI validation platform",
-    description:
-      "I spent about ten months on the team that built HolyShift, an AI platform that tests product ideas against what real buyers are actually saying. I worked all over the stack: the agent pipelines, the Python services and the Next.js frontend.",
-    tags: ["Agentic AI", "Python", "FastAPI", "Next.js"],
-    kind: "team",
-    role: "Full-stack engineer",
-    liveUrl: "https://www.holyshift.ai",
-    featured: true,
-  },
-  {
     title: "Goslarstvo Demšar - workshop website",
     description:
       "My family has made violins in Ljubljana for three generations. I took their site off an old Joomla install and rebuilt it as a Next.js app in three languages, with a CMS behind it, a gallery and contact forms. Live since summer 2026.",
     tags: ["Next.js", "TypeScript", "Sanity", "Supabase"],
     kind: "solo",
-    role: "Sole developer",
-    result: "Built and launched in 4 months",
     liveUrl: "https://demsarvioline.si",
   },
   {
@@ -210,9 +195,17 @@ export const projects: Project[] = [
       "I help out at Hermes (hbs.si), the biggest Odoo partner in Slovenia, whenever they need an extra pair of hands. I build custom Odoo modules and features for their clients.",
     tags: ["Odoo", "Python", "ERP"],
     kind: "team",
-    role: "Odoo developer, part-time",
     liveUrl: "https://www.hbs.si/en_US",
     liveLabel: "Company",
+  },
+  {
+    title: "HolyShift - AI validation platform",
+    description:
+      "I spent about ten months on the team that built HolyShift, an AI platform that tests product ideas against what real buyers are actually saying. I worked all over the stack: the agent pipelines, the Python services and the Next.js frontend.",
+    tags: ["Agentic AI", "Python", "FastAPI", "Next.js"],
+    kind: "team",
+    liveUrl: "https://www.holyshift.ai",
+    featured: true,
   },
   {
     title: "BizMatch AI - procurement automation",
@@ -229,7 +222,6 @@ export const projects: Project[] = [
       "A little side project. You hook up your Strava and it renames your activities for you, with an AI pipeline writing the names from your route, where you went and how the run actually went.",
     tags: ["Next.js", "FastAPI", "LangGraph", "PostgreSQL"],
     kind: "solo",
-    role: "Sole developer",
     maintenance: true,
   },
 ];
@@ -329,7 +321,7 @@ export const profile = {
 
 export const basketball = {
   paragraphs: [
-    "I've been playing basketball since 2014. I started out at KK Medvode, and since 2023 I've been with KK Ljubljana, playing in the top league for my age group. On top of the club season, I also play for Gimnazija Šentvid at the national school tournaments.",
+    "I've been playing basketball since 2014. I started out at KK Medvode, and since 2023 I've been with KK Ljubljana, playing in the top league for my age group. While I was at Gimnazija Šentvid, I also played for the school team at the national school tournaments.",
     "Balancing club basketball, the school team and a matura year didn't work without a lot of planning. I'm bringing the same juggling act with me to FRI.",
     "Sport has taught me a lot that carries straight over to work: showing up on the days you don't feel like it, trusting the people next to you, and making quick calls when there's no time to overthink. I try to bring the same thing to what I build.",
   ],
@@ -338,12 +330,11 @@ export const basketball = {
     { label: "Jersey", value: "#24" },
     { label: "Position", value: "Wing" },
     { label: "Previously", value: "KK Medvode · 2014-2023" },
-    { label: "School team", value: "Gimnazija Šentvid" },
+    { label: "School team", value: "Gimnazija Šentvid · 2022-2026" },
   ],
   highlights: [
     "Club: reached the quarterfinals a few times, but no medal yet. The competition is tough.",
-    "School team (Gimnazija Šentvid): national champions in 2025.",
-    "3x3: national champions in 2026.",
+    "School team (Gimnazija Šentvid): national champions in 2025 and 3x3 national champions in 2026.",
   ],
 };
 
