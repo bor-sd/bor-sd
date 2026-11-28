@@ -373,7 +373,7 @@ export const socials: Social[] = [
   { label: "GitHub", href: "https://github.com/bor-sd", icon: GitHubIcon },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/bor-skaledemsar",
+    href: "https://www.linkedin.com/in/bor-skale-demsar",
     icon: LinkedInIcon,
   },
   {
