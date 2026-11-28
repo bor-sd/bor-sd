@@ -1,7 +1,7 @@
 > 🔗 **[bor-sd.vercel.app](https://bor-sd.vercel.app)** — my website: projects, story, and how to reach me.
 
 # 💫 About Me:
-High school student combining competitive sports experience and school work with a passion for software engineering and AI development.
+Computer science student at FRI (University of Ljubljana) and software engineer at Neoproject, combining competitive sports with a passion for software engineering and AI development.
 On the court, I compete in structured youth basketball leagues with Košarkarski klub Ljubljana, and while at Gimnazija Šentvid I played for the school team in national tournaments. Off the court, I build full-stack and AI-driven systems using Python, FastAPI, Next.js, and PostgreSQL. 
 I value disciplined execution, data-verified insights, and practical engineering solutions in both sports and work.
 
